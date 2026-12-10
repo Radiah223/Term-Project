@@ -1,0 +1,194 @@
+agent loop
+agentic engineering
+agentic search
+agentsmd
+a2a
+backoff
+batch api
+brief
+budget
+bypass permissions
+checkpoint
+claudemd
+claude code
+chunking
+citations
+cli vs mcp
+codex
+compaction
+context engineering
+context rot
+context window
+cost per accepted task
+depth limit
+embeddings
+errors as observations
+eval
+evaluator optimizer
+exit code 2
+extended thinking
+fan out  fan in
+function calling
+golden set
+grounding
+guardrail
+hallucination
+handoff
+harness
+harness engineering
+headless mode
+hook
+httpsse transport
+human in the loop
+human review gate
+hybrid search
+just in time context
+latency
+least privilege
+lethal trifecta
+llm as judge
+mcp
+mcp prompts
+mcp resources
+mcp tools
+memory
+model routing
+model tiering
+non determinism
+observability
+opentelemetry
+orchestrator worker
+permission modes
+plan mode
+plugin
+posttooluse
+precompact
+pretooluse
+progressive disclosure
+prompt caching
+prompt chaining
+prompt engineering
+prompt injection
+rag
+rate limit
+regression eval
+reranking
+sandbox
+schema validation
+secrets handling
+sessionstart
+skill
+slash command
+statusline
+stdio transport
+stop condition
+stop hook
+stop_hook_active
+streamable http
+structured outputs
+subagent
+subagentstop
+supply chain risk
+system prompt
+tmux
+token
+tool
+tool annotations
+tool schema
+tracing
+userpromptsubmit
+vector store
+verifier agent
+workflow
+worktree
+agent skills
+agentic ai foundation
+builder harness
+user harness
+guide
+sensor
+computational control
+inferential control
+harness drift
+loop engineering
+goal loop
+scheduled loop
+verified exit
+no progress check
+structured notes
+vibe coding
+passk
+passk 1
+trial
+grader
+transcript
+goose
+react
+chain of thought
+plan and execute
+re planning
+supervisor worker
+retry cap with best attempt
+rewoo
+reflexion
+tree of thoughts
+lats
+self ask
+code as action
+beam width
+hierarchical agents
+blackboard
+lost update
+multiagent debate
+self consistency
+best of n
+shared blind spot
+confidence threshold
+act ask or abstain
+task state
+step checkpoint
+schema version
+state migration
+agent state machine
+working memory
+episodic memory
+semantic memory
+procedural memory
+memory write gate
+mode argument
+tool execution error
+protocol error
+read only hint
+destructive hint
+idempotent hint
+open world hint
+trusted server
+run id
+event id
+idempotency key
+model gateway
+durable execution
+event history
+replay
+activity
+deterministic workflow code
+circuit breaker
+retryable error
+fallback model
+partial result
+trajectory eval
+safety eval
+online eval
+agent bundle
+shadow mode
+assisted mode
+canary release
+control group
+beforeafter evaluation
+kill switch
+fail closed
+escalation rate
+judge calibration
+position bias
+verbosity bias
+self enhancement bias

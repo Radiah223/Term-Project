@@ -1,0 +1,151 @@
+.gitignore
+Agent Routing
+Agentic Coding
+Agentic Loop
+AI Agent
+AI Latency Tolerance
+AI Pair Programming
+API (Application Programming Interface)
+API Key
+Artificial Intelligence (AI)
+Async/Await
+Augmentation
+Authentication
+Authorization
+Benchmark
+Boilerplate
+Branch
+Brownfield Project
+Bug
+Build Process
+C.L.E.A.R. Review Framework
+C.O.D.E.S. Collaboration Model
+Chain of Thought
+Charm Pricing
+CI/CD (Continuous Integration / Continuous Deployment)
+Code Completion
+Code Generation
+Code Interpreter
+Commit
+Commit History
+Component
+Composer Mode
+Constraint-Based Prompting
+Context Priming
+Context Window
+Conversion Rate
+CORS (Cross-Origin Resource Sharing)
+Cron Job
+CRUD
+Cursor
+Cursor Rules
+Customer Churn
+D.O.C.S. Methodology
+Database
+Debugging with AI
+Dependency
+Deployment
+Docker
+Domain Name
+Edge Case Testing
+Embeddings
+Environment Variables
+Eval (Evaluation)
+Few-Shot Prompting
+Fine-Tuning
+Framework Components
+Framework vs Library
+Freemium Model
+Frontend vs Backend
+Function
+GitHub
+GPT (Generative Pre-trained Transformer)
+Greenfield Project
+Guardrails
+Hallucination
+IDE (Integrated Development Environment)
+In-Context Learning
+Inference
+JSON (JavaScript Object Notation)
+JWT (JSON Web Token)
+Knowledge Base
+Landing Page
+Large Language Model (LLM)
+Linting
+Local Models
+Localhost
+Lock File
+Markdown
+MCP (Model Context Protocol)
+Merchant of Record (MoR)
+Merge Conflict
+Middleware
+Migration (Database)
+Mission Control
+Model Switching
+Multi-Agent System
+Multi-Turn Conversation
+Multimodal AI
+MVP (Minimum Viable Product)
+Natural Language Programming
+Node.js
+OAuth
+One-Shot Prototype
+Open Source
+Open Source Models
+ORM (Object-Relational Mapping)
+Package Manager
+Pattern Recognition
+Port
+Prompt
+Prompt Chaining
+Prompt Debt
+Prompt Engineering
+Prompt Injection
+Prompt Library
+Pull Request
+R.E.F.A.C.T. Methodology
+RAG (Retrieval Augmented Generation)
+React
+Refactoring Tools
+Refactoring with AI
+Repository (Repo)
+Responsive Design
+REST API
+Rubber Duck Debugging
+Runtime
+SaaS (Software as a Service)
+Sandbox
+Scaffolding
+Schema
+Semantic Search
+Serverless
+Soft Constraints
+Speech-to-Text
+SSH
+SSH Key
+State Management
+Streaming
+Structured Output
+Syntax
+System Prompt
+Tech Stack
+Technical Debt Accumulation
+Temperature
+Terminal
+Test-Driven Prompting
+Token Economy
+Tokens
+Tool Use (Function Calling)
+Type Safety
+TypeScript
+UI/UX
+Usage-Based Pricing
+Variable
+Version Control
+Vibe Check
+Vibe Coding
+Vibe Lock
+VPS (Virtual Private Server)
+Webhook
+Zero-Shot Prompting
